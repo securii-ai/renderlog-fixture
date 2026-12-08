@@ -1,0 +1,23 @@
+{
+ "user": {
+  "outputs": {
+   "default": {
+    "type": "redshift",
+    "method": "iam",
+    "iam_profile": "poc",
+    "threads": 1,
+    "host": "127.0.0.1",
+    "port": 1,
+    "user": "poc",
+    "password": "x",
+    "dbname": "poc",
+    "schema": "poc",
+    "cluster_id": "poc",
+    "region": "us-east-1",
+    "sslmode": "prefer",
+    "retries": 0
+   }
+  },
+  "target": "default"
+ }
+}
